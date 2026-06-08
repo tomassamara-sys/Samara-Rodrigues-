@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSustentável | O Futuro da Terra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Agro<span>Sustentável</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#calculadora">Simulador</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Cultivando um amanhã mais verde</h1>
+            <p>A agricultura sustentável equilibra a produção de alimentos com a preservação do nosso planeta.</p>
+            <a href="#praticas" class="btn">Conheça as Práticas</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-padding">
+        <h2>O que é Agricultura Sustentável?</h2>
+        <p class="sub-text">É um método de cultivo que busca atender às necessidades alimentares do presente sem comprometer as gerações futuras, respeitando o meio ambiente, sendo economicamente viável e socialmente justa.</p>
+    </section>
+
+    <section id="praticas" class="section-padding bg-light">
+        <h2>Pilares Práticos</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>Rotação de Culturas</h3>
+                <p>Alternar as espécies plantadas na mesma área ajuda a manter os nutrientes do solo e reduz o surgimento de pragas.</p>
+            </div>
+            <div class="card">
+                <h3>Captação de Água</h3>
+                <p>Sistemas de irrigação por gotejamento e reuso de água da chuva evitam o desperdício desse recurso vital.</p>
+            </div>
+            <div class="card">
+                <h3>Adubação Orgânica</h3>
+                <p>Uso de compostagem e biofertilizantes em vez de produtos químicos agressivos, protegendo o lençol freático.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculadora" class="section-padding">
+        <h2>Simulador de Economia de Água</h2>
+        <p class="sub-text">Descubra quantos litros de água podem ser salvos por mês ao trocar a irrigação convencional pela técnica de gotejamento em uma pequena horta.</p>
+        
+        <div class="form-container">
+            <label for="area">Tamanho da horta (em metros quadrados):</label>
+            <input type="number" id="area" placeholder="Ex: 50" min="1">
+            <button onclick="calcularEconomia()" class="btn">Calcular Economia</button>
+            
+            <div id="resultado" class="result-box hidden">
+                </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AgroSustentável. Desenvolvido para um futuro melhor.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
